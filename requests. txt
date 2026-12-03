@@ -1,0 +1,141 @@
+
+
+GetBooksPaged
+curl -H 'sec-ch-ua-platform: "Linux"' -H 'x-requested-with: XMLHttpRequest' -H 'user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36' -H 'accept: application/json, text/javascript, */*; q=0.01' -H 'sec-ch-ua: "Not.A/Brand";v="24", "Chromium";v="158"' -H 'content-type: application/x-www-form-urlencoded; charset=UTF-8' -H 'sec-ch-ua-mobile: ?0' -H 'origin: https://miraydijital.com' -H 'sec-fetch-site: same-origin' -H 'sec-fetch-mode: cors' -H 'sec-fetch-dest: empty' -H 'referer: https://miraydijital.com/MobileApp/BookPublic/BookList' --compressed -H 'accept-language: en-US,en;q=0.9' -H 'cookie: __RequestVerificationToken=XEvOPs3Q2zGUMn7EIzJ29HYWyzs3xC8fcfm3u0mKFTjV8mDsl6K5AMzt_85mb_7O54zoPTR8EVaBgc2GLTGIG3kI-ruahPIVmwilhoHYfdI1' -H 'cookie: DEVAPP.AUTH=AF6F96067976436ED12F1F9FAF81A113CD2D69EB30C5903D5F1C7562BFF6278F872846E6393F909A3CDB1D4435FF330C7B8E78F37AF0C6E52F0C84C32D5D843A70B2A995CF92DC4E2F6961E101A82623B14F86E6D765495B703C26B7C526623C822AFBBB02453C000F37CF20178A57790F6AEFCDD007EE975F14B2F83C04CEE1' -H 'cookie: DEVAPP.SID=8fda7fbed04740ef89f0b9aefda53e89' -H 'cookie: DevApp.User=75b843be-90cf-41b1-85cf-6124d30cf321' -H 'cookie: DevApp.ManagedSchool-75b843be-90cf-41b1-85cf-6124d30cf321=9804' -H 'priority: u=1, i' -X POST https://miraydijital.com/MobileApp/BookPublic/GetAllBooksPaged -d 'SortClause=ClassDisplayOrder+asc%2CLessonDisplayOrder+asc%2CDisplayOrder&SortOrder=ASC&SelectedClassIds%5B%5D=NaN&SelectedLessonIds%5B%5D=NaN&GetBooksOnlyWhichHasPublishedTest=false&Name=&PageSize=20&PageIndex=1'
+
+    "Items": [
+        {
+            "DisplayOrder": 0,
+            "ClassDisplayOrder": 1,
+            "LessonDisplayOrder": 2,
+            "Name": "Matematik Kitabım İlkokul 1 (Güncel Baskı)",
+            "DefaultName": "Matematik Kitabım İlkokul 1 (Güncel Baskı)",
+            "NameByTenant": null,
+            "LessonId": 2,
+            "LessonName": "Matematik",
+            "ClassId": 1,
+            "AppBookUserGroupIds": null,
+            "ClassName": "1. Sınıf",
+            "Classes": null,
+            "ClassAndLessonName": "1. Sınıf - Matematik",
+            "CoverImageUrl": "/Content/images/missingbook.svg",
+            "DefaultCoverImageUrl": "/Content/images/missingbook.svg",
+            "CoverImage": null,
+            "PublicCoverImageUrl": "/Content/images/missingbook.svg",
+            "BookContents": null,
+            "EducationYearId": null,
+            "EducationYearName": null,
+            "SmartBookAttachmentId": null,
+            "HasSmartBookAttachment": false,
+            "AttachmentId": null,
+            "HasBookPages": false,
+            "HasSolutionPages": false,
+            "HasSolution": false,
+            "HasSubBookSolution": false,
+            "HasSubjectVideo": false,
+            "ShopUrl": null,
+            "HasActivity": false,
+            "VideoAccessByOnlyQrCode": false,
+            "AppBookCategoryId": null,
+            "AppBookCategoryName": null,
+            "IsLinuxFileExist": false,
+            "HasSmartBookWithVideo": false,
+            "AppBookParentName": null,
+            "AppBookParentId": null,
+            "AuthorName": null,
+            "Isbn": null,
+            "BookType": 10,
+            "IsActive": true,
+            "UserGroupId": 5,
+            "BookContentTreeViewModel": null,
+            "AppBookDescription": null,
+            "BookFlipBookUrl": null,
+            "SideBarBookList": null,
+            "HasBookGains": false,
+            "IsGroupBook": false,
+            "HasGroup": false,
+            "BookTypeStr": "Soru Bankası",
+            "BookKind": null,
+            "BookKindId": null,
+            "Themes": [],
+            "HideLibrary": false,
+            "NotStarted": false,
+            "InProgress": false,
+            "Completed": false,
+            "CanSolvable": true,
+            "ExamDate": null,
+            "IsTryingExam": false,
+            "RelatedTryingExamId": null,
+            "TryingExamCategoryId": null,
+            "ExamStartDate": null,
+            "RemainToStart": 0,
+            "ExamEndDate": null,
+            "RemainToEnd": 0,
+            "IsHaveSpecialDate": false,
+            "IsTimeLimited": false,
+            "ExamDuration": null,
+            "IsDownloadable": false,
+            "ExamIsDownloadable": false,
+            "SolutionsAccessible": false,
+            "HasOnlineSmartBook": false,
+            "BookLetCount": 1,
+            "BookLetTypes": [
+                0
+            ],
+            "Id": 1430,
+            "Guid": "1f95114f-8ce3-42cb-931a-6a7200f61403",
+            "CreatedOn": "/Date(-62135596800000)/",
+            "CreatedOnStr": "01.01.0001 - 00:00",
+            "UpdatedOn": "/Date(-62135596800000)/",
+            "UpdatedOnStr": "01.01.0001 - 00:00",
+            "IsDeleted": false
+        },
+    ]
+
+
+
+
+
+GetBooks
+curl -H 'sec-ch-ua-platform: "Linux"' -H 'x-client-app: library' -H 'authorization: Bearer DXGyZPz0ZfbfnSBLQtnGWGa9tMm_9pIjhWuIkIDYPsnbjMH9pVushtQzRlwroV8btgXZPjYCgZs3Y5eP-4a4r5X6Ky4JnC2uO1Tm1eTWdE7U2GputapbEjGvnUBZgXT0r2wyUFteBqT3BddvNXyxI3T8Ta7ICIy1hi4TdifvzPt3P_Ww3dkgEk3FQ9IWIfCiMkH4qqXcwX_MVx5nEgLXPal0auJeRRPV6EMZCGmV9Sr8X0dpeuanCWCOFyfIVe-BTZT8ryJ5NIq8ZdW-FV6DOZoNZcArwGk0i_GKfYaq0HjBiZHlt8Veui83DqMJNi_hE2p4e-l9A7PrnQLJUrbRCHTM0phVAdMZ_sjbgkj8ssUu99m5NUE-UH6EoRqTQCDVjBqok6sEf2SKORCSpt2HFNaxJzfBVVVsuz1nPiyf_M7pPRYF2akhhhrsfQPk2C6UGHMWdKDyXooUYLIF7trzaw9fwH13c-MYMuF69MKElHzMKWJzJ7IhamgJv9yIpJTJoiYR7yQWwayZ18cTY02mQRbuNv_6Z81dlDnQ4jFuwamWMH94YN2k6cl0yx7t2wQ-D2stEDwuyKaxQD9Ld_z3P6lo3FcTEXfOoNtRSEcyL3Zeavftf2YM5wlyFHwmI6attnQtG50WtEzlZYc5a0E-bp-I41Gz-VOIV7Dl6eKO4_f43OkRRZB6a9pdCkttYncY779UCjxH-GLADkSQOmtEqiG_jwkCCx_NjdWIAZzdLQz3tnLV6BPFvd6AIs2zHPbzkFE_AhvuK1bpnROkI0AetCXUMyxmlekpt2raTXVMmqBgNksiQoWjR_Sf2lzlQ8bFEOPAmYBQX4Zz_rRQu298eDsaxxyOgWG53Lxty8bu3pJvjpCuYHkxN4s7uTkjpEteK8LD3LHPovxDFoJW7rmNU6Gkuy42dCFptm6DX_vrsyUplJZxb5ksIfIbhITCMQwra2APmHIuITlswuRe9A3VfDX8efSPGJ8QPtN-AaDDqb7HF04dZDIBfC7jPbq1PIqlrbawGR7htkjIsVxkTIf-uIryP-SjEYnrAGazR2s0Keft7ArVtEQrBEnTQzGmecglEDlwxh-u1LThAzz_sC3Td4yLepI8ppbRfPZ4NUus4sR_hhsJ8UyH1Evu-yqhmjHtx1gp85bYJPd8Dt11154uj0bT_3OaWhVF67ROj4pzi_nX0qP8JgLCEtJuze06ymXP_e296nTgg3UE30WLCS0xX2A_2mMRm-hEkd-mH4szO77GVuDwYAY1gUdaZ7zKbZI0ErsUZAtuUVdOjgXUbJyF06E5l628ikfhcGlejEPhTB5PYF-zRxvlFQzQzz5G6FBqPn1EfKKlIv365b2EuFIwJNm74ivFYD9anGYXFND6kCBTBDNrwO0evnBymjpjWIWRCX_hcIk-7H0GV8YFHuJfaD5JNJFuNxsbvN4dDVAljNqvYXEbws7sGIMBSmwI-nC9XfkPY821Y6IhaQvpkWVVsu1qeupWFSDZVgoRr8Tw0jPdFiepgyOSp2IhtGSNRZhyCrGtNrLRoJVeUzDP1ZrfqEZQW1RcqQCWHm5blL34Mr6HZBRqWTsFiee0n_OX4JgpQoapoHdUKXIPZ53E64K0WtVJG7Sz22H0fvVUyecE87rmoPrVwCr20RNJ8Jb4Xf_1-DMHn17j3ck2BdzxBRNmogCAqTbB39Z6sQPh-qE4YN7QcQP6YHewIC1Akpjcw7zIfm6PwGK4TrOmq3ld8aB7UVcKhmDJcTDeyy0acvo8LlP0v1b6KMCBZzzLeZBcNFUbeUV5pukyK-YFTlMHVFt0Wakl-vPYI0gUIKTCYsz9dsWCeBPG50JklynZNMjqbWIxFw-uxbIV6tCJWDJqtdzhkd2wMDuxbGS3T3kLdcprWj3RGIfbY5tGzsRiUvm4SrWr593ge1_megQFjSC3VTDS-a_zYOfIMn_bsbXSmKAOhjjgLnv_SappzrjPgiFsipwJ0yC-yB21IiIGVHRnwOpFZsBooqLEQirrHbc9oUVopzMN4PAwWJl5PUjuQ9TZ6rxOhBKAvv_K5XiKzJ3O75q0v2m-yNNQIPSioZwi84gBsKQPfEjwozSE4tUlLK9kGEqRccNHRqyJn612Sgm3-ko9B8W65GKoYXTx5mnDBcpXpiSb-tXp_5K7ADPqjLvSQjVMcbisItjry-RyB3QgtIJ_gDTefs-ZWQtzUaQZq4XckAMadxBEnPSnlEnnwcxpdOKFDWFvxK0-Kf9ZQywchxLCcX_HhrV_kEvMr3l1ABUMH51_Z8gj4nAcOb0uUUuKjdoUC7Z-1hB-q2WLdka_SRBJDN44Y4KuK_jTAbXVwpGo5cQdYsPa08rPt8T1pME5rW4L7Zpwnqwy1GFpJC9TOU9lCtw6YUAyr_lmlQHmdpp9uzGSaEYErTKxaIo9qECzt6-naLwr2uZUn1auHcGh18AT_8VfMFKaqKF9k9pf77YkfKtspItc7clehc0UFK3ozZsviKqqFTcJC2BGpVZL3XjLqgqEJyk3qSJiEDOWdIRHDRwFER1zImif66LPjBETeB-0SCcvprmvbO1GJGuLYhYP0ctcNDpjYos4rDOMTUQJ14YcxDmEhqdw43j_l8vE2Kne6-7seqCcoG9yeAIyc_MzCGGtOhUietjzLnTrJPBUf1IeSnTinBPVsEO6gyxTNPsf_qqEPn8tQrB3joBr5oo5KEIpxxvdShwpLaTOI9_AB5V3JWH1j5AeEKBflv2v-_TwfTKt0sf7ZicJsN6IkCVEk8bzWzlIwA6NZJ-yAtjguQrJB53j-4LgAB424URnX4Rsj4CmRiDlDV2kdEHisOXgLwHENEQz_SzklCJTU_o_6m-C0y-FfYPuDHQxFFIdjRV8xwmfLBku7m7c4Vlgo0QiO0K_HTSDUE_n0bA6KkZFvv1UufIM309RPxZ9pwOx8-6FH-ShO85I_Ked29C3AEtO-ZGsQuf7gHjkJqfqe_7WOwBFU_nN7jMg9iaND-VLA2o3N-rLnTQZlHIS4XrLHQgXPipexOGHf5bQjtSuoUykVyjcHYENO3W4FpA2U84rxHM1AYtXNMumqlV1kv9cDnIMdraucQJf80xrpcnNMo8K1iBrJGO3p6EhIKhc1_4YW33Kk0K0AIeFQdSFUFbrT9EVYoyKDZpY8KLcNa5xxG_rnn_RtEVLkgMUjBMNY0992psm-71AR3wOR2rn-lu5BPivxyCT5AajNva0F7R4IQUpuxXTUNwba2jzOTtmMwqqcDuT49iPh5ly2YynMZjzrbyw3q00_NxNg9Hvq4xazCwBij9sH5RjXnrvR7I3ogEJyLuZBOUc45Ib6DAzMk89UMp9PV8QU6UxTBAiL1KuW3St8zTpTcUAhBy26PyTakMuMwz_APe__XHZWN2mgr0T5wjFMOZzXZfVRFookoIMpivGq6EdKpaiziOm-E2C8W7ELL8ffqaKcyX7kx9tvzL4VGNEJ8xXWm9hbEjNCHf8oMhBaCRuqOElEt8s-r9UwLUNsxsQRnDGsOxmoYekYxNVZWxRGgokQsnHWYCTzK8TfnYAhuZDm024I60H3pMfWNXQZAbhtmtbmCLOiotp3au7oWDnkMyC-1gTLj3AutCItXg515xMHBjDfXjDTl3xGeoYrnF5bx1KJbnOk3EhNSw95nJvWKGyPAkQ_jdJUjuA6C7P7qSXo1s4EpUUgnuw8AnqOnYrV3Uzx_cEYb1KqZG_LTS1eCvKhjT3pSlX1-Cyi-hqqBM8DmKJeb8RNQBjY9a3EYTVLSsPrAv15psEY9sSOWBoGg44Fd12jz4nHGGU3bu6ZMkNvTsvC4QalXfGyPG64kLEwaRv8eQwKOYu68ftdMoP0s8o-ngkp6uK3l2dP0twEqbXOubdf2bWrGRqYEJAhTwEQM-AD15aCnd8QWF1I7NF6AmVh-XfJp3csURSINXeLl_TxsIQ4tu8dVaAc1hIl_yqqn_jwMNd1nmPG2kfEUeLik_TPECNFHKfulauSWYMl7YnE_LbiKxhGQ1IUo6xbhTQ33oIjaoFEiwaxmnHhTPbOzk0AjHFI6ipirBbXLNwam2OPRUa9VJSQIwEPYQXmLqg6gX6yhzRjbq3FSgFVP-aQlD-SJJ8w8t5IN3Sys1l5rSVlRJLi6LuKWt0IgRT3gDMHcsLBM2ddidUmDUoI3VkfrJtWahdFvEZkrtLYIb5X5fKEVBuGPUD_IQUgr5OUyujm78j3yUGB_0rDhYxpzrFHmyiwoL0w0akJcQ9zMY4IBiLn7CtI1N_di4OHYwDhjcLNLtpJ6B-jiw_Ik1qzhq8uWirZq3fDOT2-wvbn3Aj4WpjnkO5gZUjzNX8QeANiySg0bQ7Lm5BFfK20rYpnUepeHjRjJwTQav_bCvvIz9CwoEKoXSxdEY7mBTlKULZ29ETEixTkBArGny37sGfBejlx7cPtMZ0v8D3EKE6TiqsoX48egzJengAymhxik9cXRKRROHwrn5r44FdJKIakkcqHSIdbQx-AWcMcUpSZPjwqAVMip1ZkB6pWrytx_H_ocUuL1NcPRuD_G_vLrqrGcYGWP0UrCYol_bTeLAyO7QOQnSypQOfDNSnXJPFaLhjzL6jMU_5clkPuq83aWTrIO7pWKabImEzx0nEYD_RzHt5DsmiYm8jNaz66stJb6Jc7PEWvuEOnQlYiAu2ctGc-nn7aSuPaeyVEDQvAhgpvIU3DW_t1g2MzokONsk-bQqHzIqFWs4PsuH3yIKkbKisN7hZgppKhKbZPM9Tm2cbYuhBwJZNlW63nH231n34oZ3xBA7FSTcmSgr3cgQYAGYiKfJN__hB6LY-l4iTGBx7XeT1jTdeOsSLWSlwWvGFFTrU-CtFLZViiQfQlm0S26w0vHo1uNd3q4pmNGQIreqbO6LKmSkPFY1EOYGsTIX7omk0iMMYBEVdBZFjZOhY6fFbhWuMxqMy4Xxv21CaOvpwVQWkaozcqZ3EoqT-S0OV4H7ZEwfJEGq1DWJZ4PuDNalLdcIuTd6pcWbByIMjGnPn0XLXnMGgQ6XOzQM_GzrVsFlBxUTc' -H 'sec-ch-ua: "Not.A/Brand";v="24", "Chromium";v="158"' -H 'sec-ch-ua-mobile: ?0' -H 'user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36' -H 'accept: application/json' -H 'x-client-version: 3.0.8' -H 'x-client-device: Web - chrome - Linux x86_64' -H 'sec-fetch-site: same-origin' -H 'sec-fetch-mode: cors' -H 'sec-fetch-dest: empty' -H 'referer: https://miraydijital.com/library/miray/books' --compressed -H 'accept-language: en-US,en;q=0.9' -H 'cookie: __RequestVerificationToken=XEvOPs3Q2zGUMn7EIzJ29HYWyzs3xC8fcfm3u0mKFTjV8mDsl6K5AMzt_85mb_7O54zoPTR8EVaBgc2GLTGIG3kI-ruahPIVmwilhoHYfdI1' -H 'cookie: DEVAPP.AUTH=AF6F96067976436ED12F1F9FAF81A113CD2D69EB30C5903D5F1C7562BFF6278F872846E6393F909A3CDB1D4435FF330C7B8E78F37AF0C6E52F0C84C32D5D843A70B2A995CF92DC4E2F6961E101A82623B14F86E6D765495B703C26B7C526623C822AFBBB02453C000F37CF20178A57790F6AEFCDD007EE975F14B2F83C04CEE1' -H 'cookie: DEVAPP.SID=8fda7fbed04740ef89f0b9aefda53e89' -H 'cookie: DevApp.User=75b843be-90cf-41b1-85cf-6124d30cf321' -H 'cookie: DevApp.ManagedSchool-75b843be-90cf-41b1-85cf-6124d30cf321=9804' -H 'priority: u=1, i' https://miraydijital.com/api/smartbook/SbPublic/GetBooks
+
+
+ "books": [
+        {
+            "id": 1015,
+            "guid": "0e6abf99-c933-40ff-9d35-8eb48f2ef671",
+            "title": "10. Sınıf Biyoloji Ders Anlatım Fasikülleri 1",
+            "DefaultTitle": "10. Sınıf Biyoloji Ders Anlatım Fasikülleri 1",
+            "publisherId": 1,
+            "publisher": "Miray Yayınları",
+            "classIds": "2",
+            "classId": 2,
+            "classNames": "10. Sınıf",
+            "classOrder": 10,
+            "lessonId": 9,
+            "lessonIds": "9",
+            "lessonNames": "Biyoloji",
+            "lessonOrder": 9,
+            "category": "2025-2026",
+            "displayOrder": 0,
+            "CoverImageUrl": "https://miraydijital.com//Media/UserData/kurumsal/kapak-görselleri/thumbs/thumb_17_09_2025_14_05_47{10-biyoloji-daf-1}.jpg",
+            "coverImageUrl": "https://miraydijital.com//Media/UserData/kurumsal/kapak-görselleri/thumbs/thumb_17_09_2025_14_05_47{10-biyoloji-daf-1}.jpg",
+            "updatedOn": "2025-09-19T16:09:03.877",
+            "isGroup": false,
+            "groupId": 1171,
+            "hasGroup": true,
+            "groupTitle": "10. Sınıf Biyoloji Ders Anlatım Fasikülleri (Güncel Baskı)",
+            "isLocked": false,
+            "isPackage": false,
+            "isPreview": false
+        },
+
+
+GetSmartBook
+curl -H 'sec-ch-ua-platform: "Linux"' -H 'x-client-app: library' -H 'authorization: Bearer DXGyZPz0ZfbfnSBLQtnGWGa9tMm_9pIjhWuIkIDYPsnbjMH9pVushtQzRlwroV8btgXZPjYCgZs3Y5eP-4a4r5X6Ky4JnC2uO1Tm1eTWdE7U2GputapbEjGvnUBZgXT0r2wyUFteBqT3BddvNXyxI3T8Ta7ICIy1hi4TdifvzPt3P_Ww3dkgEk3FQ9IWIfCiMkH4qqXcwX_MVx5nEgLXPal0auJeRRPV6EMZCGmV9Sr8X0dpeuanCWCOFyfIVe-BTZT8ryJ5NIq8ZdW-FV6DOZoNZcArwGk0i_GKfYaq0HjBiZHlt8Veui83DqMJNi_hE2p4e-l9A7PrnQLJUrbRCHTM0phVAdMZ_sjbgkj8ssUu99m5NUE-UH6EoRqTQCDVjBqok6sEf2SKORCSpt2HFNaxJzfBVVVsuz1nPiyf_M7pPRYF2akhhhrsfQPk2C6UGHMWdKDyXooUYLIF7trzaw9fwH13c-MYMuF69MKElHzMKWJzJ7IhamgJv9yIpJTJoiYR7yQWwayZ18cTY02mQRbuNv_6Z81dlDnQ4jFuwamWMH94YN2k6cl0yx7t2wQ-D2stEDwuyKaxQD9Ld_z3P6lo3FcTEXfOoNtRSEcyL3Zeavftf2YM5wlyFHwmI6attnQtG50WtEzlZYc5a0E-bp-I41Gz-VOIV7Dl6eKO4_f43OkRRZB6a9pdCkttYncY779UCjxH-GLADkSQOmtEqiG_jwkCCx_NjdWIAZzdLQz3tnLV6BPFvd6AIs2zHPbzkFE_AhvuK1bpnROkI0AetCXUMyxmlekpt2raTXVMmqBgNksiQoWjR_Sf2lzlQ8bFEOPAmYBQX4Zz_rRQu298eDsaxxyOgWG53Lxty8bu3pJvjpCuYHkxN4s7uTkjpEteK8LD3LHPovxDFoJW7rmNU6Gkuy42dCFptm6DX_vrsyUplJZxb5ksIfIbhITCMQwra2APmHIuITlswuRe9A3VfDX8efSPGJ8QPtN-AaDDqb7HF04dZDIBfC7jPbq1PIqlrbawGR7htkjIsVxkTIf-uIryP-SjEYnrAGazR2s0Keft7ArVtEQrBEnTQzGmecglEDlwxh-u1LThAzz_sC3Td4yLepI8ppbRfPZ4NUus4sR_hhsJ8UyH1Evu-yqhmjHtx1gp85bYJPd8Dt11154uj0bT_3OaWhVF67ROj4pzi_nX0qP8JgLCEtJuze06ymXP_e296nTgg3UE30WLCS0xX2A_2mMRm-hEkd-mH4szO77GVuDwYAY1gUdaZ7zKbZI0ErsUZAtuUVdOjgXUbJyF06E5l628ikfhcGlejEPhTB5PYF-zRxvlFQzQzz5G6FBqPn1EfKKlIv365b2EuFIwJNm74ivFYD9anGYXFND6kCBTBDNrwO0evnBymjpjWIWRCX_hcIk-7H0GV8YFHuJfaD5JNJFuNxsbvN4dDVAljNqvYXEbws7sGIMBSmwI-nC9XfkPY821Y6IhaQvpkWVVsu1qeupWFSDZVgoRr8Tw0jPdFiepgyOSp2IhtGSNRZhyCrGtNrLRoJVeUzDP1ZrfqEZQW1RcqQCWHm5blL34Mr6HZBRqWTsFiee0n_OX4JgpQoapoHdUKXIPZ53E64K0WtVJG7Sz22H0fvVUyecE87rmoPrVwCr20RNJ8Jb4Xf_1-DMHn17j3ck2BdzxBRNmogCAqTbB39Z6sQPh-qE4YN7QcQP6YHewIC1Akpjcw7zIfm6PwGK4TrOmq3ld8aB7UVcKhmDJcTDeyy0acvo8LlP0v1b6KMCBZzzLeZBcNFUbeUV5pukyK-YFTlMHVFt0Wakl-vPYI0gUIKTCYsz9dsWCeBPG50JklynZNMjqbWIxFw-uxbIV6tCJWDJqtdzhkd2wMDuxbGS3T3kLdcprWj3RGIfbY5tGzsRiUvm4SrWr593ge1_megQFjSC3VTDS-a_zYOfIMn_bsbXSmKAOhjjgLnv_SappzrjPgiFsipwJ0yC-yB21IiIGVHRnwOpFZsBooqLEQirrHbc9oUVopzMN4PAwWJl5PUjuQ9TZ6rxOhBKAvv_K5XiKzJ3O75q0v2m-yNNQIPSioZwi84gBsKQPfEjwozSE4tUlLK9kGEqRccNHRqyJn612Sgm3-ko9B8W65GKoYXTx5mnDBcpXpiSb-tXp_5K7ADPqjLvSQjVMcbisItjry-RyB3QgtIJ_gDTefs-ZWQtzUaQZq4XckAMadxBEnPSnlEnnwcxpdOKFDWFvxK0-Kf9ZQywchxLCcX_HhrV_kEvMr3l1ABUMH51_Z8gj4nAcOb0uUUuKjdoUC7Z-1hB-q2WLdka_SRBJDN44Y4KuK_jTAbXVwpGo5cQdYsPa08rPt8T1pME5rW4L7Zpwnqwy1GFpJC9TOU9lCtw6YUAyr_lmlQHmdpp9uzGSaEYErTKxaIo9qECzt6-naLwr2uZUn1auHcGh18AT_8VfMFKaqKF9k9pf77YkfKtspItc7clehc0UFK3ozZsviKqqFTcJC2BGpVZL3XjLqgqEJyk3qSJiEDOWdIRHDRwFER1zImif66LPjBETeB-0SCcvprmvbO1GJGuLYhYP0ctcNDpjYos4rDOMTUQJ14YcxDmEhqdw43j_l8vE2Kne6-7seqCcoG9yeAIyc_MzCGGtOhUietjzLnTrJPBUf1IeSnTinBPVsEO6gyxTNPsf_qqEPn8tQrB3joBr5oo5KEIpxxvdShwpLaTOI9_AB5V3JWH1j5AeEKBflv2v-_TwfTKt0sf7ZicJsN6IkCVEk8bzWzlIwA6NZJ-yAtjguQrJB53j-4LgAB424URnX4Rsj4CmRiDlDV2kdEHisOXgLwHENEQz_SzklCJTU_o_6m-C0y-FfYPuDHQxFFIdjRV8xwmfLBku7m7c4Vlgo0QiO0K_HTSDUE_n0bA6KkZFvv1UufIM309RPxZ9pwOx8-6FH-ShO85I_Ked29C3AEtO-ZGsQuf7gHjkJqfqe_7WOwBFU_nN7jMg9iaND-VLA2o3N-rLnTQZlHIS4XrLHQgXPipexOGHf5bQjtSuoUykVyjcHYENO3W4FpA2U84rxHM1AYtXNMumqlV1kv9cDnIMdraucQJf80xrpcnNMo8K1iBrJGO3p6EhIKhc1_4YW33Kk0K0AIeFQdSFUFbrT9EVYoyKDZpY8KLcNa5xxG_rnn_RtEVLkgMUjBMNY0992psm-71AR3wOR2rn-lu5BPivxyCT5AajNva0F7R4IQUpuxXTUNwba2jzOTtmMwqqcDuT49iPh5ly2YynMZjzrbyw3q00_NxNg9Hvq4xazCwBij9sH5RjXnrvR7I3ogEJyLuZBOUc45Ib6DAzMk89UMp9PV8QU6UxTBAiL1KuW3St8zTpTcUAhBy26PyTakMuMwz_APe__XHZWN2mgr0T5wjFMOZzXZfVRFookoIMpivGq6EdKpaiziOm-E2C8W7ELL8ffqaKcyX7kx9tvzL4VGNEJ8xXWm9hbEjNCHf8oMhBaCRuqOElEt8s-r9UwLUNsxsQRnDGsOxmoYekYxNVZWxRGgokQsnHWYCTzK8TfnYAhuZDm024I60H3pMfWNXQZAbhtmtbmCLOiotp3au7oWDnkMyC-1gTLj3AutCItXg515xMHBjDfXjDTl3xGeoYrnF5bx1KJbnOk3EhNSw95nJvWKGyPAkQ_jdJUjuA6C7P7qSXo1s4EpUUgnuw8AnqOnYrV3Uzx_cEYb1KqZG_LTS1eCvKhjT3pSlX1-Cyi-hqqBM8DmKJeb8RNQBjY9a3EYTVLSsPrAv15psEY9sSOWBoGg44Fd12jz4nHGGU3bu6ZMkNvTsvC4QalXfGyPG64kLEwaRv8eQwKOYu68ftdMoP0s8o-ngkp6uK3l2dP0twEqbXOubdf2bWrGRqYEJAhTwEQM-AD15aCnd8QWF1I7NF6AmVh-XfJp3csURSINXeLl_TxsIQ4tu8dVaAc1hIl_yqqn_jwMNd1nmPG2kfEUeLik_TPECNFHKfulauSWYMl7YnE_LbiKxhGQ1IUo6xbhTQ33oIjaoFEiwaxmnHhTPbOzk0AjHFI6ipirBbXLNwam2OPRUa9VJSQIwEPYQXmLqg6gX6yhzRjbq3FSgFVP-aQlD-SJJ8w8t5IN3Sys1l5rSVlRJLi6LuKWt0IgRT3gDMHcsLBM2ddidUmDUoI3VkfrJtWahdFvEZkrtLYIb5X5fKEVBuGPUD_IQUgr5OUyujm78j3yUGB_0rDhYxpzrFHmyiwoL0w0akJcQ9zMY4IBiLn7CtI1N_di4OHYwDhjcLNLtpJ6B-jiw_Ik1qzhq8uWirZq3fDOT2-wvbn3Aj4WpjnkO5gZUjzNX8QeANiySg0bQ7Lm5BFfK20rYpnUepeHjRjJwTQav_bCvvIz9CwoEKoXSxdEY7mBTlKULZ29ETEixTkBArGny37sGfBejlx7cPtMZ0v8D3EKE6TiqsoX48egzJengAymhxik9cXRKRROHwrn5r44FdJKIakkcqHSIdbQx-AWcMcUpSZPjwqAVMip1ZkB6pWrytx_H_ocUuL1NcPRuD_G_vLrqrGcYGWP0UrCYol_bTeLAyO7QOQnSypQOfDNSnXJPFaLhjzL6jMU_5clkPuq83aWTrIO7pWKabImEzx0nEYD_RzHt5DsmiYm8jNaz66stJb6Jc7PEWvuEOnQlYiAu2ctGc-nn7aSuPaeyVEDQvAhgpvIU3DW_t1g2MzokONsk-bQqHzIqFWs4PsuH3yIKkbKisN7hZgppKhKbZPM9Tm2cbYuhBwJZNlW63nH231n34oZ3xBA7FSTcmSgr3cgQYAGYiKfJN__hB6LY-l4iTGBx7XeT1jTdeOsSLWSlwWvGFFTrU-CtFLZViiQfQlm0S26w0vHo1uNd3q4pmNGQIreqbO6LKmSkPFY1EOYGsTIX7omk0iMMYBEVdBZFjZOhY6fFbhWuMxqMy4Xxv21CaOvpwVQWkaozcqZ3EoqT-S0OV4H7ZEwfJEGq1DWJZ4PuDNalLdcIuTd6pcWbByIMjGnPn0XLXnMGgQ6XOzQM_GzrVsFlBxUTc' -H 'sec-ch-ua: "Not.A/Brand";v="24", "Chromium";v="158"' -H 'sec-ch-ua-mobile: ?0' -H 'user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36' -H 'accept: application/json' -H 'x-client-version: 3.0.8' -H 'x-client-device: Web - chrome - Linux x86_64' -H 'sec-fetch-site: same-origin' -H 'sec-fetch-mode: cors' -H 'sec-fetch-dest: empty' -H 'referer: https://miraydijital.com/library/miray/books' --compressed -H 'accept-language: en-US,en;q=0.9' -H 'cookie: __RequestVerificationToken=XEvOPs3Q2zGUMn7EIzJ29HYWyzs3xC8fcfm3u0mKFTjV8mDsl6K5AMzt_85mb_7O54zoPTR8EVaBgc2GLTGIG3kI-ruahPIVmwilhoHYfdI1' -H 'cookie: DEVAPP.AUTH=AF6F96067976436ED12F1F9FAF81A113CD2D69EB30C5903D5F1C7562BFF6278F872846E6393F909A3CDB1D4435FF330C7B8E78F37AF0C6E52F0C84C32D5D843A70B2A995CF92DC4E2F6961E101A82623B14F86E6D765495B703C26B7C526623C822AFBBB02453C000F37CF20178A57790F6AEFCDD007EE975F14B2F83C04CEE1' -H 'cookie: DEVAPP.SID=8fda7fbed04740ef89f0b9aefda53e89' -H 'cookie: DevApp.User=75b843be-90cf-41b1-85cf-6124d30cf321' -H 'cookie: DevApp.ManagedSchool-75b843be-90cf-41b1-85cf-6124d30cf321=9804' -H 'priority: u=1, i' 'https://miraydijital.com/api/smartbook/SbPublic/GetSmartBook?bookId=1095&includePageItems=true&includePageImages=false&includeGfImages=false&qpk=true'
+
+
+
+
+GetPage
+curl -H 'sec-ch-ua-platform: "Linux"' -H 'x-client-app: library' -H 'authorization: Bearer DXGyZPz0ZfbfnSBLQtnGWGa9tMm_9pIjhWuIkIDYPsnbjMH9pVushtQzRlwroV8btgXZPjYCgZs3Y5eP-4a4r5X6Ky4JnC2uO1Tm1eTWdE7U2GputapbEjGvnUBZgXT0r2wyUFteBqT3BddvNXyxI3T8Ta7ICIy1hi4TdifvzPt3P_Ww3dkgEk3FQ9IWIfCiMkH4qqXcwX_MVx5nEgLXPal0auJeRRPV6EMZCGmV9Sr8X0dpeuanCWCOFyfIVe-BTZT8ryJ5NIq8ZdW-FV6DOZoNZcArwGk0i_GKfYaq0HjBiZHlt8Veui83DqMJNi_hE2p4e-l9A7PrnQLJUrbRCHTM0phVAdMZ_sjbgkj8ssUu99m5NUE-UH6EoRqTQCDVjBqok6sEf2SKORCSpt2HFNaxJzfBVVVsuz1nPiyf_M7pPRYF2akhhhrsfQPk2C6UGHMWdKDyXooUYLIF7trzaw9fwH13c-MYMuF69MKElHzMKWJzJ7IhamgJv9yIpJTJoiYR7yQWwayZ18cTY02mQRbuNv_6Z81dlDnQ4jFuwamWMH94YN2k6cl0yx7t2wQ-D2stEDwuyKaxQD9Ld_z3P6lo3FcTEXfOoNtRSEcyL3Zeavftf2YM5wlyFHwmI6attnQtG50WtEzlZYc5a0E-bp-I41Gz-VOIV7Dl6eKO4_f43OkRRZB6a9pdCkttYncY779UCjxH-GLADkSQOmtEqiG_jwkCCx_NjdWIAZzdLQz3tnLV6BPFvd6AIs2zHPbzkFE_AhvuK1bpnROkI0AetCXUMyxmlekpt2raTXVMmqBgNksiQoWjR_Sf2lzlQ8bFEOPAmYBQX4Zz_rRQu298eDsaxxyOgWG53Lxty8bu3pJvjpCuYHkxN4s7uTkjpEteK8LD3LHPovxDFoJW7rmNU6Gkuy42dCFptm6DX_vrsyUplJZxb5ksIfIbhITCMQwra2APmHIuITlswuRe9A3VfDX8efSPGJ8QPtN-AaDDqb7HF04dZDIBfC7jPbq1PIqlrbawGR7htkjIsVxkTIf-uIryP-SjEYnrAGazR2s0Keft7ArVtEQrBEnTQzGmecglEDlwxh-u1LThAzz_sC3Td4yLepI8ppbRfPZ4NUus4sR_hhsJ8UyH1Evu-yqhmjHtx1gp85bYJPd8Dt11154uj0bT_3OaWhVF67ROj4pzi_nX0qP8JgLCEtJuze06ymXP_e296nTgg3UE30WLCS0xX2A_2mMRm-hEkd-mH4szO77GVuDwYAY1gUdaZ7zKbZI0ErsUZAtuUVdOjgXUbJyF06E5l628ikfhcGlejEPhTB5PYF-zRxvlFQzQzz5G6FBqPn1EfKKlIv365b2EuFIwJNm74ivFYD9anGYXFND6kCBTBDNrwO0evnBymjpjWIWRCX_hcIk-7H0GV8YFHuJfaD5JNJFuNxsbvN4dDVAljNqvYXEbws7sGIMBSmwI-nC9XfkPY821Y6IhaQvpkWVVsu1qeupWFSDZVgoRr8Tw0jPdFiepgyOSp2IhtGSNRZhyCrGtNrLRoJVeUzDP1ZrfqEZQW1RcqQCWHm5blL34Mr6HZBRqWTsFiee0n_OX4JgpQoapoHdUKXIPZ53E64K0WtVJG7Sz22H0fvVUyecE87rmoPrVwCr20RNJ8Jb4Xf_1-DMHn17j3ck2BdzxBRNmogCAqTbB39Z6sQPh-qE4YN7QcQP6YHewIC1Akpjcw7zIfm6PwGK4TrOmq3ld8aB7UVcKhmDJcTDeyy0acvo8LlP0v1b6KMCBZzzLeZBcNFUbeUV5pukyK-YFTlMHVFt0Wakl-vPYI0gUIKTCYsz9dsWCeBPG50JklynZNMjqbWIxFw-uxbIV6tCJWDJqtdzhkd2wMDuxbGS3T3kLdcprWj3RGIfbY5tGzsRiUvm4SrWr593ge1_megQFjSC3VTDS-a_zYOfIMn_bsbXSmKAOhjjgLnv_SappzrjPgiFsipwJ0yC-yB21IiIGVHRnwOpFZsBooqLEQirrHbc9oUVopzMN4PAwWJl5PUjuQ9TZ6rxOhBKAvv_K5XiKzJ3O75q0v2m-yNNQIPSioZwi84gBsKQPfEjwozSE4tUlLK9kGEqRccNHRqyJn612Sgm3-ko9B8W65GKoYXTx5mnDBcpXpiSb-tXp_5K7ADPqjLvSQjVMcbisItjry-RyB3QgtIJ_gDTefs-ZWQtzUaQZq4XckAMadxBEnPSnlEnnwcxpdOKFDWFvxK0-Kf9ZQywchxLCcX_HhrV_kEvMr3l1ABUMH51_Z8gj4nAcOb0uUUuKjdoUC7Z-1hB-q2WLdka_SRBJDN44Y4KuK_jTAbXVwpGo5cQdYsPa08rPt8T1pME5rW4L7Zpwnqwy1GFpJC9TOU9lCtw6YUAyr_lmlQHmdpp9uzGSaEYErTKxaIo9qECzt6-naLwr2uZUn1auHcGh18AT_8VfMFKaqKF9k9pf77YkfKtspItc7clehc0UFK3ozZsviKqqFTcJC2BGpVZL3XjLqgqEJyk3qSJiEDOWdIRHDRwFER1zImif66LPjBETeB-0SCcvprmvbO1GJGuLYhYP0ctcNDpjYos4rDOMTUQJ14YcxDmEhqdw43j_l8vE2Kne6-7seqCcoG9yeAIyc_MzCGGtOhUietjzLnTrJPBUf1IeSnTinBPVsEO6gyxTNPsf_qqEPn8tQrB3joBr5oo5KEIpxxvdShwpLaTOI9_AB5V3JWH1j5AeEKBflv2v-_TwfTKt0sf7ZicJsN6IkCVEk8bzWzlIwA6NZJ-yAtjguQrJB53j-4LgAB424URnX4Rsj4CmRiDlDV2kdEHisOXgLwHENEQz_SzklCJTU_o_6m-C0y-FfYPuDHQxFFIdjRV8xwmfLBku7m7c4Vlgo0QiO0K_HTSDUE_n0bA6KkZFvv1UufIM309RPxZ9pwOx8-6FH-ShO85I_Ked29C3AEtO-ZGsQuf7gHjkJqfqe_7WOwBFU_nN7jMg9iaND-VLA2o3N-rLnTQZlHIS4XrLHQgXPipexOGHf5bQjtSuoUykVyjcHYENO3W4FpA2U84rxHM1AYtXNMumqlV1kv9cDnIMdraucQJf80xrpcnNMo8K1iBrJGO3p6EhIKhc1_4YW33Kk0K0AIeFQdSFUFbrT9EVYoyKDZpY8KLcNa5xxG_rnn_RtEVLkgMUjBMNY0992psm-71AR3wOR2rn-lu5BPivxyCT5AajNva0F7R4IQUpuxXTUNwba2jzOTtmMwqqcDuT49iPh5ly2YynMZjzrbyw3q00_NxNg9Hvq4xazCwBij9sH5RjXnrvR7I3ogEJyLuZBOUc45Ib6DAzMk89UMp9PV8QU6UxTBAiL1KuW3St8zTpTcUAhBy26PyTakMuMwz_APe__XHZWN2mgr0T5wjFMOZzXZfVRFookoIMpivGq6EdKpaiziOm-E2C8W7ELL8ffqaKcyX7kx9tvzL4VGNEJ8xXWm9hbEjNCHf8oMhBaCRuqOElEt8s-r9UwLUNsxsQRnDGsOxmoYekYxNVZWxRGgokQsnHWYCTzK8TfnYAhuZDm024I60H3pMfWNXQZAbhtmtbmCLOiotp3au7oWDnkMyC-1gTLj3AutCItXg515xMHBjDfXjDTl3xGeoYrnF5bx1KJbnOk3EhNSw95nJvWKGyPAkQ_jdJUjuA6C7P7qSXo1s4EpUUgnuw8AnqOnYrV3Uzx_cEYb1KqZG_LTS1eCvKhjT3pSlX1-Cyi-hqqBM8DmKJeb8RNQBjY9a3EYTVLSsPrAv15psEY9sSOWBoGg44Fd12jz4nHGGU3bu6ZMkNvTsvC4QalXfGyPG64kLEwaRv8eQwKOYu68ftdMoP0s8o-ngkp6uK3l2dP0twEqbXOubdf2bWrGRqYEJAhTwEQM-AD15aCnd8QWF1I7NF6AmVh-XfJp3csURSINXeLl_TxsIQ4tu8dVaAc1hIl_yqqn_jwMNd1nmPG2kfEUeLik_TPECNFHKfulauSWYMl7YnE_LbiKxhGQ1IUo6xbhTQ33oIjaoFEiwaxmnHhTPbOzk0AjHFI6ipirBbXLNwam2OPRUa9VJSQIwEPYQXmLqg6gX6yhzRjbq3FSgFVP-aQlD-SJJ8w8t5IN3Sys1l5rSVlRJLi6LuKWt0IgRT3gDMHcsLBM2ddidUmDUoI3VkfrJtWahdFvEZkrtLYIb5X5fKEVBuGPUD_IQUgr5OUyujm78j3yUGB_0rDhYxpzrFHmyiwoL0w0akJcQ9zMY4IBiLn7CtI1N_di4OHYwDhjcLNLtpJ6B-jiw_Ik1qzhq8uWirZq3fDOT2-wvbn3Aj4WpjnkO5gZUjzNX8QeANiySg0bQ7Lm5BFfK20rYpnUepeHjRjJwTQav_bCvvIz9CwoEKoXSxdEY7mBTlKULZ29ETEixTkBArGny37sGfBejlx7cPtMZ0v8D3EKE6TiqsoX48egzJengAymhxik9cXRKRROHwrn5r44FdJKIakkcqHSIdbQx-AWcMcUpSZPjwqAVMip1ZkB6pWrytx_H_ocUuL1NcPRuD_G_vLrqrGcYGWP0UrCYol_bTeLAyO7QOQnSypQOfDNSnXJPFaLhjzL6jMU_5clkPuq83aWTrIO7pWKabImEzx0nEYD_RzHt5DsmiYm8jNaz66stJb6Jc7PEWvuEOnQlYiAu2ctGc-nn7aSuPaeyVEDQvAhgpvIU3DW_t1g2MzokONsk-bQqHzIqFWs4PsuH3yIKkbKisN7hZgppKhKbZPM9Tm2cbYuhBwJZNlW63nH231n34oZ3xBA7FSTcmSgr3cgQYAGYiKfJN__hB6LY-l4iTGBx7XeT1jTdeOsSLWSlwWvGFFTrU-CtFLZViiQfQlm0S26w0vHo1uNd3q4pmNGQIreqbO6LKmSkPFY1EOYGsTIX7omk0iMMYBEVdBZFjZOhY6fFbhWuMxqMy4Xxv21CaOvpwVQWkaozcqZ3EoqT-S0OV4H7ZEwfJEGq1DWJZ4PuDNalLdcIuTd6pcWbByIMjGnPn0XLXnMGgQ6XOzQM_GzrVsFlBxUTc' -H 'sec-ch-ua: "Not.A/Brand";v="24", "Chromium";v="158"' -H 'sec-ch-ua-mobile: ?0' -H 'user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36' -H 'accept: application/octet-stream' -H 'x-client-version: 3.0.8' -H 'x-client-device: Web - chrome - Linux x86_64' -H 'sec-fetch-site: same-origin' -H 'sec-fetch-mode: cors' -H 'sec-fetch-dest: empty' -H 'referer: https://miraydijital.com/library/miray/books' --compressed -H 'accept-language: en-US,en;q=0.9' -H 'cookie: __RequestVerificationToken=XEvOPs3Q2zGUMn7EIzJ29HYWyzs3xC8fcfm3u0mKFTjV8mDsl6K5AMzt_85mb_7O54zoPTR8EVaBgc2GLTGIG3kI-ruahPIVmwilhoHYfdI1' -H 'cookie: DEVAPP.AUTH=AF6F96067976436ED12F1F9FAF81A113CD2D69EB30C5903D5F1C7562BFF6278F872846E6393F909A3CDB1D4435FF330C7B8E78F37AF0C6E52F0C84C32D5D843A70B2A995CF92DC4E2F6961E101A82623B14F86E6D765495B703C26B7C526623C822AFBBB02453C000F37CF20178A57790F6AEFCDD007EE975F14B2F83C04CEE1' -H 'cookie: DEVAPP.SID=8fda7fbed04740ef89f0b9aefda53e89' -H 'cookie: DevApp.User=75b843be-90cf-41b1-85cf-6124d30cf321' -H 'cookie: DevApp.ManagedSchool-75b843be-90cf-41b1-85cf-6124d30cf321=9804' -H 'priority: u=1, i' 'https://miraydijital.com/api/smartbook/SbPublic/GetPage?bookId=1095&pageNo=1&pntCwgd8xcM=oy0sO7E5urDM3pUdrdb0vv7iaF5GUxH2110voyEGCwExzNe1D4yLWT6DbRcTfBjKyzcA6ycIQ5Rd0m6KnmXMSQzz'
